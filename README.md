@@ -88,6 +88,46 @@ Research and implementation of Model Context Protocol for agentic AI systems.
 - Context management strategies
 - Tool orchestration
 
+### 📱 Social Media Analytics
+NLP-powered social media insights with sentiment analysis and engagement metrics.
+
+[![Repo](https://img.shields.io/badge/Repo-Social--Media--Analytics-blue?logo=github)](https://github.com/sherwinpaul/Social-Media-Analytics)
+- Sentiment analysis and trend detection
+- Brand monitoring and competitive intelligence
+- Content performance optimization
+
+### 💎 Diamond Price Prediction
+ML-based diamond valuation using gemological features (4Cs analysis).
+
+[![Repo](https://img.shields.io/badge/Repo-Diamond--Price--Prediction-blue?logo=github)](https://github.com/sherwinpaul/Diamond-Price-Prediction)
+- Price prediction models (R² >0.90)
+- Quality classification and grading
+- Market insights and valuation
+
+### 💳 Credit Risk Predictive Analytics
+Credit scoring and loan default prediction for financial institutions.
+
+[![Repo](https://img.shields.io/badge/Repo-Credit--Risk--Predictive--Analytics-blue?logo=github)](https://github.com/sherwinpaul/Credit-Risk-Predictive-Analytics)
+- Default probability models
+- Risk-based lending decisions
+- Basel II/III compliance
+
+### 🎵 Symphony Orchestra Database
+Database management system for symphony operations and ticketing.
+
+[![Repo](https://img.shields.io/badge/Repo-Symphony--Orchestra--Database-blue?logo=github)](https://github.com/sherwinpaul/Symphony-Orchestra-Database)
+- Relational database design
+- Ticketing and donor management
+- Event scheduling and financial tracking
+
+### 🚗 Uber Trip Analytics Dashboard
+Power BI dashboard for ride-sharing analytics and operational metrics.
+
+[![Repo](https://img.shields.io/badge/Repo-Uber--Trip--Analytics--Dashboard-blue?logo=github)](https://github.com/sherwinpaul/Uber-Trip-Analytics-Dashboard)
+- Demand forecasting and surge pricing
+- Driver performance metrics
+- Geospatial analysis and route optimization
+
 ## 💼 Technical Skills
 
 ### Languages & Frameworks
