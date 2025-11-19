@@ -1,6 +1,6 @@
 # Hi, I'm Sherwin 👋
 
-**Data Scientist | ML Engineer | Analytics Professional**
+**Data and AI Analyst | Data Engineer | Analytics Professional**
 
 Transforming data into actionable insights through advanced analytics, machine learning, and AI-powered solutions. Specialized in demand forecasting, IoT analytics, and production-ready ML systems.
 
